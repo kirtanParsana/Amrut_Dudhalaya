@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Amrut Dugdhalaya | Pure Dairy Since 1981</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar" id="navbar">
+    <div class="nav-container">
+        <a href="#home" class="nav-logo">Amrut Dugdhalaya</a>
+        <div class="nav-toggle" id="navToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="#home" class="nav-link">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#products" class="nav-link">Products</a></li>
+            <li><a href="#subscription" class="nav-link">Subscribe</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+
+<header class="parallax-section" id="home">
+    <div class="header-overlay"></div>
+    <div class="container header-content reveal">
+        <h1 class="parallax-text rellax" data-rellax-speed="-2" data-speed="0.5">Amrut Dugdhalaya</h1>
+        <p class="parallax-text rellax" data-rellax-speed="-2" data-speed="0.3">Pure & Fresh Dairy Products in Junagadh Since 1981</p>
+        <div class="buttons parallax-text" data-speed="0.1">
+            <a href="tel:+919426226824" class="btn">Call Now</a>
+            <a href="https://wa.me/919426226824" target="_blank" class="btn secondary">Order on WhatsApp</a>
+        </div>
+    </div>
+</header>
+
+<section class="about reveal" id="about">
+    <div class="container">
+        <h2 class="rellax" data-rellax-speed="0.5">અમૃત દુગ્ધાલય વિશે</h2>
+        <p class="lead">
+            1981 થી ગાંધી ચોક, જૂનાગઢ ખાતે વિશ્વાસપૂર્વક સેવા આપતા અમૃત દુગ્ધાલયમાં 
+            શુદ્ધ દૂધ અને તાજા દૂધના ઉત્પાદનો ઉપલબ્ધ છે.
+        </p>
+        <p>
+            Serving families of Junagadh with purity, hygiene, and freshness for over 40 years.
+        </p>
+    </div>
+</section>
+
+<section class="products" id="products">
+    <div class="container">
+        <h2 class="reveal rellax" data-rellax-speed="0.5">Our Products | અમારા ઉત્પાદનો</h2>
+        <div class="slider-container">
+            <div class="slider-track">
+            <div class="card glass reveal" data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-glare="true" data-tilt-max-glare="0.5" data-tilt-scale="1.05" style="transition-delay: 0.1s" onclick="openModal('Fresh Milk', 'તાજું દૂધ', 'assets/milk.png')">
+                <div class="card-image">
+                    <img src="assets/milk.png" alt="Fresh Milk">
+                </div>
+                <div class="card-content">
+                    <h3>Fresh Milk</h3>
+                    <p>તાજું દૂધ</p>
+                </div>
+            </div>
+            <div class="card glass reveal" data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-glare="true" data-tilt-max-glare="0.5" data-tilt-scale="1.05" style="transition-delay: 0.2s" onclick="openModal('Curd', 'દહીં', 'assets/curd.png')">
+                <div class="card-image">
+                    <img src="assets/curd.png" alt="Curd">
+                </div>
+                <div class="card-content">
+                    <h3>Curd</h3>
+                    <p>દહીં</p>
+                </div>
+            </div>
+            <div class="card glass reveal" data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-glare="true" data-tilt-max-glare="0.5" data-tilt-scale="1.05" style="transition-delay: 0.3s" onclick="openModal('Buttermilk', 'છાસ', 'assets/buttermilk.png')">
+                <div class="card-image">
+                    <img src="assets/buttermilk.png" alt="Buttermilk">
+                </div>
+                <div class="card-content">
+                    <h3>Buttermilk</h3>
+                    <p>છાસ</p>
+                </div>
+            </div>
+            <div class="card glass reveal" data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-glare="true" data-tilt-max-glare="0.5" data-tilt-scale="1.05" style="transition-delay: 0.4s" onclick="openModal('Butter', 'માખણ', 'assets/butter.png')">
+                <div class="card-image">
+                    <img src="assets/butter.png" alt="Butter">
+                </div>
+                <div class="card-content">
+                    <h3>Butter</h3>
+                    <p>માખણ</p>
+                </div>
+            </div>
+            <div class="card glass reveal" data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-glare="true" data-tilt-max-glare="0.5" data-tilt-scale="1.05" style="transition-delay: 0.5s" onclick="openModal('Pure Desi Ghee', 'શુદ્ધ ઘી', 'assets/ghee.png')">
+                <div class="card-image">
+                    <img src="assets/ghee.png" alt="Pure Desi Ghee">
+                </div>
+                <div class="card-content">
+                    <h3>Pure Desi Ghee</h3>
+                    <p>શુદ્ધ ઘી</p>
+                </div>
+            </div>
+            <div class="card glass reveal" data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-glare="true" data-tilt-max-glare="0.5" data-tilt-scale="1.05" style="transition-delay: 0.6s" onclick="openModal('Fresh Paneer', 'પનીર', 'assets/paneer.png')">
+                <div class="card-image">
+                    <img src="assets/paneer.png" alt="Fresh Paneer">
+                </div>
+                <div class="card-content">
+                    <h3>Fresh Paneer</h3>
+                    <p>પનીર</p>
+                </div>
+            </div>
+            <div class="card glass reveal" data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-glare="true" data-tilt-max-glare="0.5" data-tilt-scale="1.05" style="transition-delay: 0.1s" onclick="openModal('Shrikhand', 'શ્રીખંડ', 'assets/shrikhand.png')">
+                <div class="card-image">
+                    <img src="assets/shrikhand.png" alt="Shrikhand">
+                </div>
+                <div class="card-content">
+                    <h3>Shrikhand</h3>
+                    <p>શ્રીખંડ</p>
+                </div>
+            </div>
+            <div class="card glass reveal" data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-glare="true" data-tilt-max-glare="0.5" data-tilt-scale="1.05" style="transition-delay: 0.2s" onclick="openModal('Flavored Milk', 'સ્વાદિષ્ટ દૂધ', 'assets/flavored_milk.png')">
+                <div class="card-image">
+                    <img src="assets/flavored_milk.png" alt="Flavored Milk">
+                </div>
+                <div class="card-content">
+                    <h3>Flavored Milk</h3>
+                    <p>સ્વાદિષ્ટ દૂધ</p>
+                </div>
+            </div>
+
+            <div class="card glass reveal" data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-glare="true" data-tilt-max-glare="0.5" data-tilt-scale="1.05" style="transition-delay: 0.1s" onclick="openModal('Fresh Milk', 'તાજું દૂધ', 'assets/milk.png')">
+                <div class="card-image">
+                    <img src="assets/milk.png" alt="Fresh Milk">
+                </div>
+                <div class="card-content">
+                    <h3>Fresh Milk</h3>
+                    <p>તાજું દૂધ</p>
+                </div>
+            </div>
+            <div class="card glass reveal" data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-glare="true" data-tilt-max-glare="0.5" data-tilt-scale="1.05" style="transition-delay: 0.2s" onclick="openModal('Curd', 'દહીં', 'assets/curd.png')">
+                <div class="card-image">
+                    <img src="assets/curd.png" alt="Curd">
+                </div>
+                <div class="card-content">
+                    <h3>Curd</h3>
+                    <p>દહીં</p>
+                </div>
+            </div>
+            <div class="card glass reveal" data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-glare="true" data-tilt-max-glare="0.5" data-tilt-scale="1.05" style="transition-delay: 0.3s" onclick="openModal('Buttermilk', 'છાસ', 'assets/buttermilk.png')">
+                <div class="card-image">
+                    <img src="assets/buttermilk.png" alt="Buttermilk">
+                </div>
+                <div class="card-content">
+                    <h3>Buttermilk</h3>
+                    <p>છાસ</p>
+                </div>
+            </div>
+            <div class="card glass reveal" data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-glare="true" data-tilt-max-glare="0.5" data-tilt-scale="1.05" style="transition-delay: 0.4s" onclick="openModal('Butter', 'માખણ', 'assets/butter.png')">
+                <div class="card-image">
+                    <img src="assets/butter.png" alt="Butter">
+                </div>
+                <div class="card-content">
+                    <h3>Butter</h3>
+                    <p>માખણ</p>
+                </div>
+            </div>
+            <div class="card glass reveal" data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-glare="true" data-tilt-max-glare="0.5" data-tilt-scale="1.05" style="transition-delay: 0.5s" onclick="openModal('Pure Desi Ghee', 'શુદ્ધ ઘી', 'assets/ghee.png')">
+                <div class="card-image">
+                    <img src="assets/ghee.png" alt="Pure Desi Ghee">
+                </div>
+                <div class="card-content">
+                    <h3>Pure Desi Ghee</h3>
+                    <p>શુદ્ધ ઘી</p>
+                </div>
+            </div>
+            <div class="card glass reveal" data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-glare="true" data-tilt-max-glare="0.5" data-tilt-scale="1.05" style="transition-delay: 0.6s" onclick="openModal('Fresh Paneer', 'પનીર', 'assets/paneer.png')">
+                <div class="card-image">
+                    <img src="assets/paneer.png" alt="Fresh Paneer">
+                </div>
+                <div class="card-content">
+                    <h3>Fresh Paneer</h3>
+                    <p>પનીર</p>
+                </div>
+            </div>
+            <div class="card glass reveal" data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-glare="true" data-tilt-max-glare="0.5" data-tilt-scale="1.05" style="transition-delay: 0.1s" onclick="openModal('Shrikhand', 'શ્રીખંડ', 'assets/shrikhand.png')">
+                <div class="card-image">
+                    <img src="assets/shrikhand.png" alt="Shrikhand">
+                </div>
+                <div class="card-content">
+                    <h3>Shrikhand</h3>
+                    <p>શ્રીખંડ</p>
+                </div>
+            </div>
+            <div class="card glass reveal" data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-glare="true" data-tilt-max-glare="0.5" data-tilt-scale="1.05" style="transition-delay: 0.2s" onclick="openModal('Flavored Milk', 'સ્વાદિષ્ટ દૂધ', 'assets/flavored_milk.png')">
+                <div class="card-image">
+                    <img src="assets/flavored_milk.png" alt="Flavored Milk">
+                </div>
+                <div class="card-content">
+                    <h3>Flavored Milk</h3>
+                    <p>સ્વાદિષ્ટ દૂધ</p>
+                </div>
+            </div>
+            </div>
+            </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="subscription parallax-bg" id="subscription">
+    <div class="container reveal">
+        <div class="glass-form-container">
+            <h2 class="rellax" data-rellax-speed="0.5">Daily Milk Subscription <br><span>દૈનિક દૂધ સેવા</span></h2>
+            <form id="subscriptionForm" class="glass-form">
+                <div class="input-group">
+                    <input type="text" placeholder="Your Name / તમારું નામ" required>
+                </div>
+                <div class="input-group">
+                    <input type="tel" placeholder="Phone Number / મોબાઇલ નંબર" required>
+                </div>
+                <div class="input-group">
+                    <input type="text" placeholder="Quantity (e.g., 1L daily)">
+                </div>
+                <div class="input-group">
+                    <textarea placeholder="Address / સરનામું"></textarea>
+                </div>
+                <button type="submit" class="btn submit-btn">Submit Inquiry</button>
+            </form>
+        </div>
+    </div>
+</section>
+
+<section class="testimonials" id="testimonials">
+    <div class="container">
+        <h2 class="reveal rellax" data-rellax-speed="0.5">What Our Customers Say | ગ્રાહકોના પ્રતિભાવો</h2>
+        <div class="testimonial-slider reveal">
+            <div class="testimonial-card glass rellax" data-rellax-speed="0.8">
+                <p class="quote">"The purest milk in Junagadh. Their daily subscription service is very reliable, and the quality of their ghee is outstanding!"</p>
+                <div class="author">
+                    <h4>Ramesh Patel</h4>
+                    <span>Customer since 2015</span>
+                </div>
+            </div>
+            <div class="testimonial-card glass rellax" data-rellax-speed="0.4">
+                <p class="quote">"આવું શુદ્ધ દૂધ જૂનાગઢમાં બીજે ક્યાંય નથી મળતું. અમૃત દુગ્ધાલયની છાસ અને દહીં પણ ખૂબ જ સ્વાદિષ્ટ છે."</p>
+                <div class="author">
+                    <h4>Bhavna Joshi</h4>
+                    <span>Customer since 2020</span>
+                </div>
+            </div>
+            <div class="testimonial-card glass rellax" data-rellax-speed="1.2">
+                <p class="quote">"Excellent service and hygiene. We have been ordering paneer and butter from them for our restaurant. Highly recommended!"</p>
+                <div class="author">
+                    <h4>Sanjay Trivedi</h4>
+                    <span>Restaurant Owner</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="contact reveal" id="contact">
+    <div class="container">
+        <h2 class="rellax" data-rellax-speed="0.5">Contact Us | સંપર્ક કરો</h2>
+        <div class="contact-cards">
+            <div class="contact-card glass rellax" data-rellax-speed="0.6">
+                <div class="icon">📍</div>
+                <h3>Visit Us</h3>
+                <p>Gandhi Chowk, Junagadh</p>
+            </div>
+            <div class="contact-card glass rellax" data-rellax-speed="1.0">
+                <div class="icon">📞</div>
+                <h3>Call Us</h3>
+                <p>+91 9426226824</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="enhanced-footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3>Amrut Dugdhalaya</h3>
+                <p>Pure & Fresh Dairy Products in Junagadh Since 1981.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#subscription">Subscribe</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Info</h4>
+                <ul>
+                    <li>📍 Gandhi Chowk, Junagadh</li>
+                    <li>📞 +91 9426226824</li>
+                    <li>✉️ info@amrutdugdhalaya.com</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Opening Hours</h4>
+                <ul>
+                    <li>Mon - Sat: 6:00 AM - 9:00 PM</li>
+                    <li>Sunday: 6:00 AM - 1:00 PM</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Amrut Dugdhalaya | All Rights Reserved</p>
+        </div>
+    </div>
+</footer>
+
+<!-- Floating Widgets -->
+<a href="https://wa.me/919426226824" target="_blank" class="floating-whatsapp" aria-label="Chat on WhatsApp">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+</a>
+
+<button id="backToTop" class="back-to-top" aria-label="Back to Top">
+    ↑
+</button>
+
+<!-- Toast Notification -->
+<div id="toast" class="toast"></div>
+
+<!-- Product Modal -->
+<div id="productModal" class="modal-overlay">
+    <div class="modal-content glass">
+        <span class="close-modal" onclick="closeModal()">&times;</span>
+        <div class="modal-body">
+            <img id="modalImage" src="" alt="Product Image">
+            <div class="modal-info">
+                <h3 id="modalTitle">Product Name</h3>
+                <p id="modalDesc" class="lead">Product Description</p>
+                <div class="modal-variants">
+                    <h4>Available Variants:</h4>
+                    <p>Standard Packing available. Contact for bulk orders.</p>
+                </div>
+                <button class="btn" onclick="window.open('https://wa.me/919426226824', '_blank')">Order via WhatsApp</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/rellax/1.12.0/rellax.min.js"></script>
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+        var rellax = new Rellax('.rellax', {
+            center: true,
+            wrapper: null,
+            round: true,
+            vertical: true,
+            horizontal: false
+        });
+    });
+</script>
+</body>
+</html>
