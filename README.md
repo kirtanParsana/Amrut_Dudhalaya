@@ -1,4 +1,3 @@
-````md
 # 🥛 Amrut Dugdhalaya
 
 A modern and responsive dairy business website built for **Amrut Dugdhalaya**, serving fresh and pure dairy products in Junagadh since 1981.
@@ -52,7 +51,7 @@ Amrut_Dugdhalaya/
 ├── style.css
 ├── script.js
 └── assets/
-````
+
 
 ---
 
